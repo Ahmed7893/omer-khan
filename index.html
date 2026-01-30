@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fragrance Store | Discover Your Signature Scent</title>
+    <meta name="description" content="Discover The Fragrance Store's luxury collection of premium perfumes. Floral, Oud, and refined scents for every occasion.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <nav class="container">
+            <div class="logo">
+                <a href="#">The Fragrance Store</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="icon-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" class="icon-link"><i class="fa-regular fa-heart"></i></a>
+                <a href="#" class="icon-link cart-icon"><i class="fa-solid fa-bag-shopping"></i><span class="badg">0</span></a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content container">
+                <div class="hero-text">
+                    <span class="eyebrow">Exquisite Essence</span>
+                    <h1>Discover Your <br>Signature Scent</h1>
+                    <p>Experience the art of perfumery with our curated collection of rare and timeless fragrances.</p>
+                    <div class="hero-buttons">
+                        <a href="#featured" class="btn btn-primary">Shop Now</a>
+                        <a href="#collections" class="btn btn-secondary">Explore Collections</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- Placeholder for the generated hero image -->
+                    <div class="image-wrapper">
+                         <!-- Since I cannot copy the generated image path directly in this tool call, 
+                              I will reference it relatively if I move it, or using an absolute path 
+                              if I can locate it. For now, I will use a placeholder DIV that I will
+                              style or JS to inject the image I generated. 
+                              Actually, I should copy the generated images to the workspace folder. -->
+                        <img src="assets/hero_perfume_bottle.png" alt="Luxury Perfume Bottle" class="floating-bottle">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to Explore</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="collections" class="section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Curated Collections</h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card" data-aos="fade-up">
+                        <div class="category-content">
+                            <i class="fa-solid fa-person-dress"></i>
+                            <h3>Women</h3>
+                            <a href="#" class="link-arrow">View <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="category-content">
+                            <i class="fa-solid fa-person"></i>
+                            <h3>Men</h3>
+                            <a href="#" class="link-arrow">View <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="category-content">
+                            <i class="fa-solid fa-venus-mars"></i>
+                            <h3>Unisex</h3>
+                            <a href="#" class="link-arrow">View <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="category-content">
+                            <i class="fa-solid fa-gem"></i>
+                            <h3>Luxury Oud</h3>
+                            <a href="#" class="link-arrow">View <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section id="featured" class="section dark-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Featured Fragrances</h2>
+                    <p class="subtitle">Our most coveted scents of the season</p>
+                    <div class="separator gold-separator"></div>
+                </div>
+                
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/featured_perfume_floral.png" alt="Floral Elegance">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Add to Cart"><i class="fa-solid fa-plus"></i></button>
+                                <button class="action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Floral</span>
+                            <h3>Ethereal Bloom</h3>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="price">$145.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/featured_perfume_oud.png" alt="Midnight Oud">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Add to Cart"><i class="fa-solid fa-plus"></i></button>
+                                <button class="action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Oud Wood</span>
+                            <h3>Arabian Nights</h3>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="price">$210.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/hero_perfume_bottle.png" alt="Aurum Elixir">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Add to Cart"><i class="fa-solid fa-plus"></i></button>
+                                <button class="action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Oriental</span>
+                            <h3>Aurum Elixir</h3>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <p class="price">$185.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section id="why-us" class="section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-stopwatch"></i>
+                        </div>
+                        <h3>Long-lasting</h3>
+                        <p>Formulated to stay with you from morning until night.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3>Premium Ingredients</h3>
+                        <p>Sourced from the finest botanicals and rare woods globally.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <h3>100% Authentic</h3>
+                        <p>Guaranteed original fragrances directly from master perfumers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Client Experiences</h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="reviews-slider">
+                    <div class="review-card">
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Absolutely stunning packaging and the 'Arabian Nights' scent is exactly what I've been looking for. Sophisticated and deep."</p>
+                        <div class="reviewer">
+                            <div class="avatar">EB</div>
+                            <div class="details">
+                                <h4>Eleanor B.</h4>
+                                <span>Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"The 'Ethereal Bloom' is perfection. It feels like a luxury experience from the unboxing to the wearing."</p>
+                        <div class="reviewer">
+                            <div class="avatar">MJ</div>
+                            <div class="details">
+                                <h4>Michael J.</h4>
+                                <span>Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section id="newsletter" class="section dark-section">
+            <div class="container newsletter-container">
+                <div class="newsletter-content text-center">
+                    <h2>Join The Inner Circle</h2>
+                    <p>Subscribe for exclusive access to limited editions and member-only pricing.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn btn-gold">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">The Fragrance Store</a>
+                    <p>Elevating your daily ritual with scents that define you.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Shop</h4>
+                        <ul>
+                            <li><a href="#">Best Sellers</a></li>
+                            <li><a href="#">New Arrivals</a></li>
+                            <li><a href="#">Gift Sets</a></li>
+                            <li><a href="#">Travel Size</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Store Locator</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-column">
+                        <h4>Social</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Fragrance Store. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
